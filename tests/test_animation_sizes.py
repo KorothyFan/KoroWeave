@@ -169,7 +169,7 @@ class AnimationSizeTests(unittest.TestCase):
             fake_ffmpeg = env_dir / 'ffmpeg.exe'
             fake_ffmpeg.write_bytes(b'dummy')
             with patch.dict(os.environ, {'VASE_FFMPEG_EXE': str(fake_ffmpeg)}, clear=False):
-                self.assertEqual(find_ffmpeg_exe(), str(fake_ffmpeg))
+                self.assertEqual(Path(find_ffmpeg_exe()).resolve(), fake_ffmpeg.resolve())
 
             fake_frozen_exe = Path(folder) / 'app' / '启动 KoroWeave.exe'
             fake_frozen_exe.parent.mkdir(parents=True, exist_ok=True)
@@ -186,7 +186,7 @@ class AnimationSizeTests(unittest.TestCase):
                                      width=240, height=426, duration_s=1, fps=2)
                 local_ffmpeg = fake_frozen_exe.parent / ('ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
                 local_ffmpeg.write_bytes(b'dummy')
-                self.assertEqual(find_ffmpeg_exe(), str(local_ffmpeg))
+                self.assertEqual(Path(find_ffmpeg_exe()).resolve(), local_ffmpeg.resolve())
 
     @unittest.skipUnless('mp4' in available_formats(), 'FFmpeg MP4 encoder unavailable')
     def test_real_mp4_has_requested_portrait_dimensions_and_progress(self):
