@@ -1,0 +1,94 @@
+# -*- coding: utf-8 -*-
+"""Vase Studio GH bridge; full generation sources accompany this definition.
+
+Run in the built-in legacy GhPython component (IronPython 2.7).
+Inputs are editable source data, not a prerecorded final G-code panel.
+"""
+import io
+import json
+import os
+import subprocess
+import tempfile
+import shutil
+
+import Rhino.Geometry as rg
+from Grasshopper.Kernel import GH_RuntimeMessageLevel
+
+
+def _text(value):
+    return unicode(value) if value is not None else u""
+
+
+def _read_json(path):
+    with io.open(path, 'r', encoding='utf-8-sig') as stream:
+        return json.load(stream)
+
+
+Model = None
+Path = []
+Travel = []
+Gcode = u""
+Info = u""
+try:
+    document = ghenv.Component.OnPingDocument()
+    gh_path = document.FilePath if document is not None else None
+    if not gh_path:
+        raise ValueError('Save the GH definition before rebuilding its companion source bundle.')
+    source_dir = os.path.join(os.path.dirname(gh_path), __BUNDLE_DIRECTORY__)
+    request = _read_json(os.path.join(source_dir, 'request.json'))
+    request['texture'] = json.loads(_text(TextureJSON))
+    request['settings'] = json.loads(_text(SettingsJSON))
+    request['model']['scale'] = float(ModelScale)
+    model_path = _text(ModelFile).strip()
+    if not os.path.isabs(model_path):
+        model_path = os.path.join(source_dir, model_path)
+    request['model']['path'] = os.path.abspath(model_path)
+    # Changing the mesh is an explicit editable input; the runtime still checks
+    # shape/units/bounds and records the actual input hash in every result.
+    request['model'].pop('sha256', None)
+    executable = _text(PythonExe).strip() or 'python'
+    if os.path.isabs(executable) and not os.path.isfile(executable):
+        raise ValueError('PythonExe does not exist. Set it to Python 3.9+ with NumPy installed.')
+    temp_root = tempfile.mkdtemp(prefix='vase-studio-gh-')
+    try:
+        request_path = os.path.join(temp_root, 'request.json')
+        with io.open(request_path, 'w', encoding='utf-8') as stream:
+            stream.write(json.dumps(request, ensure_ascii=False, indent=2))
+        output_dir = os.path.join(temp_root, 'result')
+        command = [executable, '-X', 'utf8', os.path.join(source_dir, 'rebuild.py'),
+                   request_path, '--output', output_dir]
+        environment = os.environ.copy()
+        environment['PYTHONIOENCODING'] = 'utf-8'
+        process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                   cwd=source_dir, env=environment,
+                                   creationflags=0x08000000 if os.name == 'nt' else 0)
+        stdout, stderr = process.communicate()
+        if process.returncode:
+            message = stderr.decode('utf-8', 'replace') or stdout.decode('utf-8', 'replace')
+            raise RuntimeError(message[-5000:])
+        result = _read_json(os.path.join(output_dir, 'result.json'))
+        geometry = _read_json(os.path.join(output_dir, 'path.json'))
+        mesh_data = _read_json(os.path.join(output_dir, 'mesh.json'))
+        mesh = rg.Mesh()
+        for triangle in mesh_data['triangles']:
+            offset = mesh.Vertices.Count
+            for point in triangle:
+                mesh.Vertices.Add(float(point[0]), float(point[1]), float(point[2]))
+            mesh.Faces.AddFace(offset, offset + 1, offset + 2)
+        mesh.Normals.ComputeNormals()
+        mesh.Compact()
+        Model = mesh
+        for points in geometry['paths']:
+            if len(points) >= 2:
+                Path.append(rg.PolylineCurve([rg.Point3d(*point) for point in points]))
+        for points in geometry.get('travel_paths', []):
+            if len(points) >= 2:
+                Travel.append(rg.PolylineCurve([rg.Point3d(*point) for point in points]))
+        with io.open(os.path.join(output_dir, 'generated.gcode'), 'r', encoding='utf-8') as stream:
+            Gcode = stream.read()
+        Info = json.dumps(result, ensure_ascii=False, indent=2)
+    finally:
+        shutil.rmtree(temp_root, ignore_errors=True)
+except Exception as error:
+    Info = _text(error)
+    ghenv.Component.AddRuntimeMessage(GH_RuntimeMessageLevel.Error, Info)

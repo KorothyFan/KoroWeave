@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/bambulab/BambuStudio",
+  "commit": "56a57d00a591360cf41bf21383915ee5bf357be5",
+  "bundled_at_utc": "2026-11-04T08:18:56.811444+00:00",
+  "retrieved_between_utc": [
+    "2026-11-04T07:59:51.769279+00:00",
+    "2026-11-04T08:18:14.589162+00:00"
+  ],
+  "retrieval_timestamp_basis": "Modification timestamps of source cache files saved by download_official_profiles.py",
+  "license": {
+    "file": "LICENSE.BambuStudio",
+    "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/LICENSE",
+    "sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6"
+  },
+  "profiles": {
+    "A1mini": {
+      "printer_model": "Bambu Lab A1 mini",
+      "printer_model_id": "N1",
+      "printer_model_id_source": "official/machine/Bambu Lab A1 mini.json",
+      "machine_names": {
+        "0.4": "Bambu Lab A1 mini 0.4 nozzle",
+        "0.8": "Bambu Lab A1 mini 0.8 nozzle"
+      },
+      "filament_names": {
+        "PLA": "Generic PLA @BBL A1M",
+        "PETG": "Generic PETG @BBL A1M",
+        "PLA-Translucent": {
+          "0.4": "Bambu PLA Translucent @BBL A1M",
+          "0.8": "Bambu PLA Translucent @BBL A1M 0.8 nozzle"
+        }
+      },
+      "build": [
+        180,
+        180,
+        180
+      ],
+      "required_end_clearance_mm": 0.4,
+      "bed_level_mode": "set_flag_request",
+      "flow_cali_mode": "set_flag_request",
+      "flag_command_evidence": {
+        "extrude_cali_flag": "Commented M1002 set_flag extrude_cali_flag=1 in official machine_start_gcode",
+        "g29_before_print_flag": "Commented M1002 set_flag g29_before_print_flag=1 in official machine_start_gcode"
+      }
+    },
+    "A1": {
+      "printer_model": "Bambu Lab A1",
+      "printer_model_id": "N2S",
+      "printer_model_id_source": "official/machine/Bambu Lab A1.json",
+      "machine_names": {
+        "0.4": "Bambu Lab A1 0.4 nozzle",
+        "0.8": "Bambu Lab A1 0.8 nozzle"
+      },
+      "filament_names": {
+        "PLA": "Generic PLA @BBL A1",
+        "PETG": "Generic PETG @BBL A1",
+        "PLA-Translucent": {
+          "0.4": "Bambu PLA Translucent @BBL A1",
+          "0.8": "Bambu PLA Translucent @BBL A1 0.8 nozzle"
+        }
+      },
+      "build": [
+        256,
+        256,
+        256
+      ],
+      "required_end_clearance_mm": 0.4,
+      "bed_level_mode": "task_flag",
+      "flow_cali_mode": "set_flag_request",
+      "flag_command_evidence": {
+        "extrude_cali_flag": "Commented M1002 set_flag extrude_cali_flag=1 in official machine_start_gcode",
+        "g29_before_print_flag": "Official template only judges the print-task flag; no set example is bundled for A1"
+      }
+    },
+    "P2S": {
+      "printer_model": "Bambu Lab P2S",
+      "printer_model_id": "N7",
+      "printer_model_id_source": "official/machine/Bambu Lab P2S.json",
+      "machine_names": {
+        "0.4": "Bambu Lab P2S 0.4 nozzle",
+        "0.8": "Bambu Lab P2S 0.8 nozzle"
+      },
+      "filament_names": {
+        "PLA": "Generic PLA @BBL P2S",
+        "PETG": "Generic PETG @BBL P2S",
+        "PLA-Translucent": {
+          "0.4": "Bambu PLA Translucent @BBL P2S 0.4 nozzle",
+          "0.8": "Bambu PLA Translucent @BBL P2S 0.8 nozzle"
+        }
+      },
+      "build": [
+        256,
+        256,
+        256
+      ],
+      "required_end_clearance_mm": 10.0,
+      "bed_level_mode": "set_flag_request",
+      "flow_cali_mode": "set_flag_request",
+      "flag_command_evidence": {
+        "extrude_cali_flag": "Commented M1002 set_flag extrude_cali_flag=1 in official machine_start_gcode",
+        "g29_before_print_flag": "Commented M1002 set_flag g29_before_print_flag=1 in official machine_start_gcode"
+      }
+    }
+  },
+  "files": {
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle.json",
+      "sha256": "c9e61a08e6adbf493c851d186fd4beb4281bf9a3a4981e64cfe0e8ec5f909c4b"
+    },
+    "official/machine/fdm_bbl_3dp_001_common.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/fdm_bbl_3dp_001_common.json",
+      "sha256": "f911d4012d803184927b48d149eb18e30e98317109424ecc988caeb9c204504a"
+    },
+    "official/machine/fdm_machine_common.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/fdm_machine_common.json",
+      "sha256": "8adb536acf0fda1ff91e437d6581a2e501ac98b8eea4004115edfd059498c64e"
+    },
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle template machine_start_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle%20template%20machine_start_gcode.json",
+      "sha256": "5c75a615095122b6de6e2cf9a00b2a27b44061c1328a150b064e91598dc4c262"
+    },
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle template machine_end_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle%20template%20machine_end_gcode.json",
+      "sha256": "1cd56e099b40c522de5148e53146aab6472d1250a131635b26e4b35d87ad3ccc"
+    },
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle template layer_change_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle%20template%20layer_change_gcode.json",
+      "sha256": "26d50465465d33a44c3f72cbcfab14fdfe12de862c21fb3ee615a2c609ce768e"
+    },
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle template time_lapse_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle%20template%20time_lapse_gcode.json",
+      "sha256": "385469b86f757ad36e28e639cc091c996973226b79f9968b7cf2bfeefd8bd430"
+    },
+    "official/machine/Bambu Lab A1 mini 0.4 nozzle template change_filament_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.4%20nozzle%20template%20change_filament_gcode.json",
+      "sha256": "85860519e1585207e2f7cc9b3bdc8b84081a25157b92689d3060330e9872d8b1"
+    },
+    "official/filament/Generic PLA @BBL A1M.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PLA%20%40BBL%20A1M.json",
+      "sha256": "24286e1c65a757bfc400cec200aa66af99c61b099b271bc399cc176417e627f1"
+    },
+    "official/filament/Generic PLA @base.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PLA%20%40base.json",
+      "sha256": "3443baeb4d1df92fd62715f59e0b65cdfaeb9a56a4cc280d0b0cdd2f20d98187"
+    },
+    "official/filament/fdm_filament_pla.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/fdm_filament_pla.json",
+      "sha256": "94dea69d9e7270e2321ac191749bad102150c49a7b8eceff8a2dd4ca4fd6ff10"
+    },
+    "official/filament/fdm_filament_common.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/fdm_filament_common.json",
+      "sha256": "20cd180533ef29214dea72fb96173758719a263f6109a781a5ecdd22b6ba771f"
+    },
+    "official/filament/Generic PETG @BBL A1M.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PETG%20%40BBL%20A1M.json",
+      "sha256": "6190f0d0085a94c521692389d5961fa082c414ef9c07acb44d54805a34e3c636"
+    },
+    "official/filament/Generic PETG @base.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PETG%20%40base.json",
+      "sha256": "6f6c6f213537cf75ab87f5eae7454a876ca268208d70f6b241c5396224a95b1a"
+    },
+    "official/filament/fdm_filament_pet.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/fdm_filament_pet.json",
+      "sha256": "43761b3156ac2390a255dbf299ac7c013556c1579473eae4f347611b0f203d64"
+    },
+    "official/machine/Bambu Lab A1 mini 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini%200.8%20nozzle.json",
+      "sha256": "5126871c327c243c9ac3686bebdc0b52215b591c289b3155a9c455f0ecbcceb4"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle.json",
+      "sha256": "f70b109cd1532542fccdc72827e0c8c06d58deded79bc8808a4fb2e0630e3144"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle template machine_start_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle%20template%20machine_start_gcode.json",
+      "sha256": "a5d4de36e2bd9414f24803ed3800e889995920068319382de78655f48a961e8d"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle template machine_end_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle%20template%20machine_end_gcode.json",
+      "sha256": "e12b6bbbc4060f90740e2c774ba0183655511fe1a8b549a4f8788f7635e38412"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle template time_lapse_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle%20template%20time_lapse_gcode.json",
+      "sha256": "631cba6aeb4b908aab43ae93fafa423172837fd1f6204b133e43005712d80c56"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle template change_filament_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle%20template%20change_filament_gcode.json",
+      "sha256": "4cadc87c4af05af853a6ccb3cfa2ab2718cec17953580a34a618556e49f6ec36"
+    },
+    "official/machine/Bambu Lab A1 0.4 nozzle template layer_change_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.4%20nozzle%20template%20layer_change_gcode.json",
+      "sha256": "356f55bd21199b1ae692db7451f01292a758739bf1b48628b96aed9bb5faea8d"
+    },
+    "official/filament/Generic PLA @BBL A1.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PLA%20%40BBL%20A1.json",
+      "sha256": "23c1aa2ebb152191ebc45b73ff997e0d91d8a2d4408f133e2dbb65560e014a6d"
+    },
+    "official/filament/Generic PETG @BBL A1.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PETG%20%40BBL%20A1.json",
+      "sha256": "99a239b4043cce26ac676218fc23744224ffc45a08607dc2dadf2257b2a74cef"
+    },
+    "official/machine/Bambu Lab A1 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%200.8%20nozzle.json",
+      "sha256": "5cbea476f6e62f92854dca4c85a5e1592c7fb201d483e8017c63d4f3fc7efee9"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle.json",
+      "sha256": "5e690e3c88409bebaef616590d099697eead5aea095225a1f4d72756b7910d2d"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template machine_start_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20machine_start_gcode.json",
+      "sha256": "11d010942d9025a259613ed304a2dd9ad6940c941fecb42c66e4db8986b14172"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template machine_end_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20machine_end_gcode.json",
+      "sha256": "840ac7f05fda06258129e27859cc72c43d88a907e6bd017bc391a1531c25796d"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template layer_change_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20layer_change_gcode.json",
+      "sha256": "b3083c668de51abc18d82034aba3fcbe5058a4ac85a2d6d340b328bb2d2f1c57"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template time_lapse_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20time_lapse_gcode.json",
+      "sha256": "a9ea0b576a49029f52085ad63eda683c1e7e8bff693050f93165bd34330a33d5"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template wrapping_detection_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20wrapping_detection_gcode.json",
+      "sha256": "b3db267ac5db28415bbfcf6ae4cee536a0f978bab589e8bf7ccdd4bbe00c7a2b"
+    },
+    "official/machine/Bambu Lab P2S 0.4 nozzle template change_filament_gcode.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.4%20nozzle%20template%20change_filament_gcode.json",
+      "sha256": "6fa04b944aaac3eb166e56ca5413125015afb6951c87e18175d2b222bc3e46d9"
+    },
+    "official/filament/Generic PLA @BBL P2S.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PLA%20%40BBL%20P2S.json",
+      "sha256": "fefe12bded33c2a4aeef9e184c7c8e16b71a460dec27aaa93ea10dab183321e3"
+    },
+    "official/filament/fdm_filament_template_direct_dual_e3d.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/fdm_filament_template_direct_dual_e3d.json",
+      "sha256": "308498826d6206f611be063e9ed7e6afe50b48e5410bb9e132f00eda483eab19"
+    },
+    "official/filament/Generic PETG @BBL P2S.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Generic%20PETG%20%40BBL%20P2S.json",
+      "sha256": "f13ed94669727472f379e8a5b4129ce16e428a73048ba3572682cbe3431424c0"
+    },
+    "official/machine/Bambu Lab P2S 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S%200.8%20nozzle.json",
+      "sha256": "cf764b69e0010be26356dc703a677ad15f3b37f388844c6a0be312dcb676320d"
+    },
+    "official/machine/Bambu Lab A1 mini.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1%20mini.json",
+      "sha256": "7b5a868259597dc3942376b921234f7785e76e78930230606931e0f1994bf589"
+    },
+    "official/machine/Bambu Lab A1.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20A1.json",
+      "sha256": "e69bb3534d26820e5f719a4419eda5209e99c176c928f9be3adc1a2a81eefb07"
+    },
+    "official/machine/Bambu Lab P2S.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/machine/Bambu%20Lab%20P2S.json",
+      "sha256": "c9f6869ddc93f4f9b29be2039355bf9e4b697cc5ffeb3a16087a89bfa76f6fb8"
+    },
+    "official/filament/Bambu PLA Translucent @BBL A1M.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20A1M.json",
+      "sha256": "2a4a3c2182fe8795cee491929e23956e3cc3a68bfff51319d5464e81c084892c"
+    },
+    "official/filament/Bambu PLA Translucent @base.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40base.json",
+      "sha256": "8d41f0800477a8305e2677330e31fe0741560797bd279955f525f0f7931b0558"
+    },
+    "official/filament/Bambu PLA Translucent @BBL A1M 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20A1M%200.8%20nozzle.json",
+      "sha256": "e4c4267f3b5a4b4af22927caf6de511ccacebdc4f62df82f409a38cd7d03c933"
+    },
+    "official/filament/Bambu PLA Translucent @BBL A1.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20A1.json",
+      "sha256": "38c062a74ab0a8bc13ec3107da47bac6e462cbe07deb7e2cabd75326d53ba8e8"
+    },
+    "official/filament/Bambu PLA Translucent @BBL A1 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20A1%200.8%20nozzle.json",
+      "sha256": "b7858f4348e87f980a1cc55653a01b82a71bf8a879e7dac146189d984ad4860c"
+    },
+    "official/filament/Bambu PLA Translucent @BBL P2S 0.4 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20P2S%200.4%20nozzle.json",
+      "sha256": "de73e6e727fbd4ea1829ba036ef9faa9740a759a41f54b583d5a61519c346480"
+    },
+    "official/filament/Bambu PLA Translucent @BBL P2S 0.8 nozzle.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/Bambu%20PLA%20Translucent%20%40BBL%20P2S%200.8%20nozzle.json",
+      "sha256": "b68fefeac9eb8258d68bcd435835eb1d8c164a3b1c19a0f331fe8ddecf2dc711"
+    },
+    "official/filament/fdm_filament_template_direct_dual.json": {
+      "url": "https://raw.githubusercontent.com/bambulab/BambuStudio/56a57d00a591360cf41bf21383915ee5bf357be5/resources/profiles/BBL/filament/fdm_filament_template_direct_dual.json",
+      "sha256": "05ff9da1b376c751939f1fc9d9d151cbb5ae042364c47dfba20191dbe4902b03"
+    }
+  },
+  "derivation_source": "https://github.com/bambulab/BambuStudio/blob/56a57d00a591360cf41bf21383915ee5bf357be5/src/libslic3r/GCode.cpp",
+  "file_format": {
+    "export": "plain .gcode",
+    "studio_transfer_evidence": "https://github.com/bambulab/BambuStudio/blob/56a57d00a591360cf41bf21383915ee5bf357be5/src/slic3r/GUI/Plater.cpp#L19657",
+    "studio_transfer_note": "Studio source supports sending raw .gcode to printer storage, then starting from the printer; direct remote Print is not supported for raw .gcode.",
+    "printer_firmware_execution_verified": false,
+    "handy_raw_gcode_execution_verified": false,
+    "gcode_3mf_packaging_verified": false,
+    "packaging_requirements": "A model/nozzle-specific sliced-task package needs verified plate G-code, slice_info/model identifiers, matching print/project metadata and thumbnail packaging. No shell is borrowed from another printer."
+  },
+  "human_chosen_context": {
+    "supported_plate": "Textured PEI Plate only",
+    "extruder_and_filament_ids": "Single nozzle, single material; all initial IDs are zero",
+    "spiral_mode": true,
+    "print_sequence": "by layer",
+    "overall_chamber_temperature": 0,
+    "hold_chamber_temp_for_flat_print": false,
+    "temperature_override": "Use user first/other nozzle and first-layer bed settings; do not silently replace them with Generic defaults",
+    "outer_wall_volumetric_speed": "Actual rectangular w*h*speed*effective_flow_ratio, capped by both program limit and official Generic material maximum; differs from Studio rounded-bead Flow model",
+    "flush_derivation": "Official filament_flush_volumetric_speed, fallback official filament_max_volumetric_speed; official filament_flush_temp, fallback nozzle_temperature_range_high (normal prime mode)",
+    "calibration_requests": "Set flags only where the bundled model template includes the command as a commented example. False requests the zero branch, which can still contain firmware extrusion adjustment (P2S). Execution requires compatible firmware and print-task settings.",
+    "vibration_cali": "True only. Preserve the complete official mechanical check, including required homing/plate-detection moves.",
+    "end_clearance": "Reject model heights leaving insufficient room for original unconditional end lifts; do not rewrite official end movement expressions."
+  },
+  "material_extension": {
+    "key": "PLA-Translucent",
+    "display": "Bambu PLA Translucent",
+    "filament_type": "PLA",
+    "filament_id": "GFA17",
+    "retrieved_at_utc": "2026-11-05T15:11:07.126890+00:00",
+    "source_commit": "56a57d00a591360cf41bf21383915ee5bf357be5"
+  }
+}

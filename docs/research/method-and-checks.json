@@ -1,0 +1,19 @@
+{
+  "ideal": {
+    "samples_per_period": 200000,
+    "max_rms_numeric_formula_error": 2.194901067464894e-05
+  },
+  "actual": {
+    "rows": 220,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2",
+    "xyz_precision_mm": 0.001,
+    "line_width_mm": 0.42,
+    "layer_height_mm": 0.2,
+    "A_mm": 1.5,
+    "n": 14,
+    "band_rows": 3,
+    "cylinder_height_mm": 32,
+    "roi": "24 x 8 mm fixed central camera-plane window; avoids end rims for all tested views",
+    "scope": "Two-wall camera transparency, nominal elliptical strands; not physical/surface porosity"
+  }
+}

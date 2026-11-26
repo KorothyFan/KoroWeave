@@ -1,0 +1,27 @@
+name: 问题反馈
+description: 报告导入、预览、导出或实际打印中遇到的问题。
+body:
+  - type: input
+    id: version
+    attributes:
+      label: KoroWeave 版本
+      placeholder: v0.8.3
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤与预期结果
+      description: 请说明模型单位、参数、导出格式和实际发生的现象。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 设备和环境
+      description: Windows、显卡、打印机、喷嘴、耗材和 Bambu Studio 版本（按相关项填写）。
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图、模型或错误记录
+      description: 仅上传有权公开的文件，并先去掉个人路径、序列号和凭证。

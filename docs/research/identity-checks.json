@@ -1,0 +1,9 @@
+{
+  "complementary_shifts_equal_ideal_mean_square": true,
+  "period_0.48_bands": 25,
+  "period_0.5_bands": 2,
+  "period_0.52_bands": 25,
+  "zero_and_one_equal_without_transition": true,
+  "zero_and_one_differ_with_transition_max_coordinate_mm": 3.0,
+  "convergence_rows": 9
+}

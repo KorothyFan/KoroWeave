@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.stl binary
+*.png binary
+*.webp binary
+*.ico binary
+*.zip binary
+*.gcode -text
+source/vase_studio/machine_presets/official/** -text
+source/vase_studio/machine_presets/LICENSE.BambuStudio -text
