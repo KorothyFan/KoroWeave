@@ -139,7 +139,7 @@ class AgentChecks(unittest.TestCase):
         self.assertFalse(result['sent_to_printer'])
         self.assertFalse(result['stats']['requires_reslicing'])
         self.assertTrue(result['stats']['continuous_toolpath_preserved'])
-        self.assertEqual(result['stats']['path'],str(archive))
+        self.assertEqual(Path(result['stats']['path']).resolve(), archive.resolve())
         self.assertEqual(read_gcode_bytes(archive),saved)
         verify_sliced_3mf(archive,saved)
         before=archive.read_bytes()
